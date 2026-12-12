@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.vercel
+.chrome-*/
+preview-*.png
+qa-*.txt
+tmp/
+.env*
