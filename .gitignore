@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+.next/
+/out/
+/build/
+
+# Vercel link metadata and environment secrets
+.vercel/
+.env*
+!.env.example
+
+# Local inspection artifacts
+.chrome-*/
+preview-*.png
+qa-*.txt
+*.tsbuildinfo
+npm-debug.log*
